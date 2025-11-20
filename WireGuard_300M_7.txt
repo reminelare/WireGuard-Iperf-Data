@@ -1,0 +1,29 @@
+Connecting to host 10.10.10.254, port 5210
+[  5] local 10.10.10.1 port 50628 connected to 10.10.10.254 port 5210
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec  35.3 MBytes   296 Mbits/sec  27079  
+[  5]   1.00-2.00   sec  36.2 MBytes   304 Mbits/sec  27737  
+[  5]   2.00-3.00   sec  35.8 MBytes   300 Mbits/sec  27420  
+[  5]   3.00-4.00   sec  35.7 MBytes   299 Mbits/sec  27367  
+[  5]   4.00-5.00   sec  35.7 MBytes   299 Mbits/sec  27360  
+[  5]   5.00-6.00   sec  30.4 MBytes   255 Mbits/sec  23327  
+[  5]   6.00-7.00   sec  40.9 MBytes   343 Mbits/sec  31350  
+[  5]   7.00-8.00   sec  36.1 MBytes   302 Mbits/sec  27646  
+[  5]   8.00-9.00   sec  34.3 MBytes   288 Mbits/sec  26295  
+[  5]   9.00-10.00  sec  37.2 MBytes   312 Mbits/sec  28548  
+[  5]  10.00-11.00  sec  35.5 MBytes   298 Mbits/sec  27186  
+[  5]  11.00-12.00  sec  36.0 MBytes   302 Mbits/sec  27614  
+[  5]  12.00-13.00  sec  34.2 MBytes   287 Mbits/sec  26222  
+[  5]  13.00-14.00  sec  34.2 MBytes   287 Mbits/sec  26229  
+[  5]  14.00-15.00  sec  37.0 MBytes   310 Mbits/sec  28360  
+[  5]  15.00-16.00  sec  37.6 MBytes   316 Mbits/sec  28842  
+[  5]  16.00-17.00  sec  34.1 MBytes   286 Mbits/sec  26142  
+[  5]  17.00-18.00  sec  37.4 MBytes   314 Mbits/sec  28661  
+[  5]  18.00-19.00  sec  31.9 MBytes   268 Mbits/sec  24470  
+[  5]  19.00-20.00  sec  39.5 MBytes   330 Mbits/sec  30250  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-20.00  sec   715 MBytes   300 Mbits/sec  0.000 ms  0/548105 (0%)  sender
+[  5]   0.00-20.02  sec   353 MBytes   148 Mbits/sec  0.034 ms  277489/548105 (51%)  receiver
+
+iperf Done.
